@@ -12,12 +12,12 @@ Backend Engineering &nbsp; / &nbsp; API Development &nbsp; / &nbsp; Relational D
 ### Tech Stack
 
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Java &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Spring&nbsp;Boot &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;React &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Oracle &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Git &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Docker
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Java &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Spring&nbsp;Boot &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;React &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Oracle &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Git &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Docker
 </p>
 
 <details>
@@ -34,4 +34,4 @@ Backend Engineering &nbsp; / &nbsp; API Development &nbsp; / &nbsp; Relational D
 
 ### Connect
 
-<a href="https://www.linkedin.com/in/malek-nasser/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="18" height="18" align="middle" alt="" />&nbsp;LinkedIn ↗</a>
+<a href="https://www.linkedin.com/in/malek-nasser/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="18" height="18" align="middle" alt="" />&#8288;&nbsp;LinkedIn ↗</a>
