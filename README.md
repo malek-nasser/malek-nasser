@@ -11,7 +11,7 @@
   <a href="#connect">Connect</a>
 </p> -->
 
-I’m Malek, a **Java Software Engineer** focused on backend and full-stack development. My core stack combines **Java and Spring Boot**, **React**, and **Oracle**.
+**Java Software Engineer** focused on backend and full-stack development. My core stack combines **Java and Spring Boot**, **React**, and **Oracle**.
 
 
 ### Technical Stack
