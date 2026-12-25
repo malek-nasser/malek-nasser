@@ -1,32 +1,32 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 520px)" srcset="./assets/editorial-header-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-header-dark.svg" />
-  <source media="(max-width: 520px)" srcset="./assets/editorial-header-light-mobile.svg" />
-  <img src="./assets/editorial-header-light.svg" width="100%" alt="Malek Nasser — Java Software Engineer | Full Stack Development" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 520px)" srcset="./assets/editorial-polished-dark-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/editorial-polished-dark.svg" />
+  <source media="(max-width: 520px)" srcset="./assets/editorial-polished-light-mobile.svg" />
+  <img src="./assets/editorial-polished-light.svg" width="100%" alt="Malek Nasser — Java Software Engineer | Full Stack Development" />
 </picture>
 
 ### Technical Focus
 
-Backend Engineering · API Development · Relational Databases
+Backend Engineering &nbsp; / &nbsp; API Development &nbsp; / &nbsp; Relational Databases
 
 ### Tech Stack
 
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="24" height="24" alt="" /> Java &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="24" height="24" alt="" /> Spring Boot &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" alt="" /> React &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="24" height="24" alt="" /> Oracle &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24" height="24" alt="" /> Git &nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="24" height="24" alt="" /> Docker
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Java &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Spring&nbsp;Boot &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;React &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Oracle &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Git &nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="24" height="24" align="middle" alt="" />&nbsp;Docker
 </p>
 
 <details>
 <summary>Full tech stack</summary>
 
-- **Backend & APIs:** Java · Spring Boot · Spring Framework · Spring MVC · Spring Data JPA · Spring Security · Hibernate · REST APIs · JSON · XML
-- **Frontend:** React · JavaScript · HTML · CSS · Sass
-- **Databases:** Oracle Database · MySQL · SQLite · SQL · PL/SQL
-- **Tools & Testing:** Git · Maven · Docker · JUnit
+<p><strong>Backend &amp; APIs:</strong> Java · Spring Boot · Spring Framework · Spring MVC · Spring Data JPA · Spring Security · Hibernate · REST APIs · JSON · XML</p>
+<p><strong>Frontend:</strong> React · JavaScript · HTML · CSS · Sass</p>
+<p><strong>Databases:</strong> Oracle Database · MySQL · SQLite · SQL · PL/SQL</p>
+<p><strong>Tools &amp; Testing:</strong> Git · Maven · Docker · JUnit</p>
 
 </details>
 
@@ -34,4 +34,4 @@ Backend Engineering · API Development · Relational Databases
 
 ### Connect
 
-[LinkedIn ↗](https://www.linkedin.com/in/malek-nasser/)
+<a href="https://www.linkedin.com/in/malek-nasser/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="18" height="18" align="middle" alt="" />&nbsp;LinkedIn ↗</a>
