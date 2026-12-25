@@ -11,14 +11,14 @@ Backend Engineering &nbsp; / &nbsp; API Development &nbsp; / &nbsp; Relational D
 
 ### Tech Stack
 
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Java &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Spring&nbsp;Boot &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;React &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Oracle &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Git &nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="24" height="24" align="middle" alt="" />&#8288;&nbsp;Docker
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/tech-stack-dark-narrow.svg" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/tech-stack-dark-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+  <source media="(max-width: 420px)" srcset="./assets/tech-stack-light-narrow.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/tech-stack-light-mobile.svg" />
+  <img src="./assets/tech-stack-light.svg" width="560" alt="Java · Spring Boot · React · Oracle · Git · Docker" />
+</picture>
 
 <details>
 <summary>Full tech stack</summary>
