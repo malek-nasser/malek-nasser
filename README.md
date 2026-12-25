@@ -23,10 +23,10 @@ Backend Engineering &nbsp; / &nbsp; API Development &nbsp; / &nbsp; Relational D
 <details>
 <summary>Full tech stack</summary>
 
-<p><strong>Backend &amp; APIs:</strong> Java · Spring Boot · Spring Framework · Spring MVC · Spring Data JPA · Spring Security · Hibernate · REST APIs · JSON · XML</p>
-<p><strong>Frontend:</strong> React · JavaScript · HTML · CSS · Sass</p>
-<p><strong>Databases:</strong> Oracle Database · MySQL · SQLite · SQL · PL/SQL</p>
-<p><strong>Tools &amp; Testing:</strong> Git · Maven · Docker · JUnit</p>
+<div><strong>Backend &amp; APIs:</strong> Java · Spring Boot · Spring Framework · Spring MVC · Spring Data JPA · Spring Security · Hibernate · REST APIs · JSON · XML</div>
+<div><strong>Frontend:</strong> React · JavaScript · HTML · CSS · Sass</div>
+<div><strong>Databases:</strong> Oracle Database · MySQL · SQLite · SQL · PL/SQL</div>
+<div><strong>Tools &amp; Testing:</strong> Git · Maven · Docker · JUnit</div>
 
 </details>
 
