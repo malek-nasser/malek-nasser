@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="#technical-stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+<!--   <a href="#github-activity">Activity</a> &nbsp;·&nbsp; -->
   <a href="#connect">Connect</a>
 </p>
 
@@ -45,13 +45,13 @@ My interests are in **enterprise software engineering** and **AI-assisted develo
 - **Full-stack systems:** connecting Java backends, React interfaces, and relational data.
 - **AI-assisted engineering:** exploring support for coding, testing, and documentation, with code review and verification central to the workflow.
 
-### GitHub Activity
+<!-- ### GitHub Activity
 
 <p>
   <a href="https://github.com/malek-nasser?tab=followers"><img src="https://img.shields.io/github/followers/malek-nasser?style=flat-square&amp;label=Followers&amp;labelColor=172235&amp;color=3699e8" alt="GitHub followers" /></a>
   <a href="https://github.com/malek-nasser?tab=repositories"><img src="https://img.shields.io/github/stars/malek-nasser?affiliations=OWNER&amp;style=flat-square&amp;label=Repository%20stars&amp;labelColor=172235&amp;color=269e91" alt="Stars on public repositories" /></a>
 </p>
-
+ -->
 ### Connect
 
 **[LinkedIn ↗](https://www.linkedin.com/in/malek-nasser/)** &nbsp;·&nbsp; **[GitHub ↗](https://github.com/malek-nasser)**
