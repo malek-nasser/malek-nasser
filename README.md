@@ -5,11 +5,11 @@
   <img src="./assets/premium-type-light.svg" width="100%" alt="Malek Nasser — Java Software Engineer | Java, Spring Boot, React, Oracle" />
 </picture>
 
-<p align="center">
+<!-- <p align="center">
   <a href="#technical-stack">Stack</a> &nbsp;·&nbsp;
-<!--   <a href="#github-activity">Activity</a> &nbsp;·&nbsp; -->
+  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
-</p>
+</p> -->
 
 I’m Malek, a **Java Software Engineer** focused on backend and full-stack development. My core stack combines **Java and Spring Boot**, **React**, and **Oracle**.
 
