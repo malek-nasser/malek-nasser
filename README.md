@@ -30,10 +30,10 @@
 
 | Area | Technologies |
 | :--- | :--- |
-| **Backend & APIs** | Java · Spring Boot · Spring MVC · Spring Data JPA · Hibernate · Spring Security · REST APIs |
-| **Frontend** | React · JavaScript · HTML · CSS · Sass |
+| **Backend & APIs** | Java · Spring Boot · Spring MVC · Spring Data JPA · Hibernate · Spring Security · REST APIs · Servlets · JSP  |
+| **Frontend** | React · JavaScript · HTML · CSS · Tailwind CSS · Bootstrap · Sass |
 | **Databases** | Oracle Database · MySQL · SQL · PL/SQL |
-| **Tools & Testing** | Git · Maven · Docker · JUnit |
+| **Tools & Testing** | Git · GitHub · Maven · Docker · CI/CD · JUnit |
 
 </details>
 
@@ -45,15 +45,27 @@ My interests are in **enterprise software engineering** and **AI-assisted develo
 - **Full-stack systems:** connecting Java backends, React interfaces, and relational data.
 - **AI-assisted engineering:** exploring support for coding, testing, and documentation, with code review and verification central to the workflow.
 
-<!-- ### GitHub Activity
+### GitHub Overview
 
 <p>
-  <a href="https://github.com/malek-nasser?tab=followers"><img src="https://img.shields.io/github/followers/malek-nasser?style=flat-square&amp;label=Followers&amp;labelColor=172235&amp;color=3699e8" alt="GitHub followers" /></a>
-  <a href="https://github.com/malek-nasser?tab=repositories"><img src="https://img.shields.io/github/stars/malek-nasser?affiliations=OWNER&amp;style=flat-square&amp;label=Repository%20stars&amp;labelColor=172235&amp;color=269e91" alt="Stars on public repositories" /></a>
+  <a href="https://github.com/malek-nasser?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-View-3699E8?style=flat-square&logo=github&labelColor=172235" alt="Repositories" />
+  </a>
+  <a href="https://github.com/malek-nasser?tab=repositories">
+    <img src="https://img.shields.io/github/stars/malek-nasser?affiliations=OWNER&style=flat-square&logo=github&label=Stars&labelColor=172235&color=269E91" alt="Total Stars" />
+  </a>
+  <a href="https://github.com/malek-nasser?tab=followers">
+    <img src="https://img.shields.io/github/followers/malek-nasser?style=flat-square&logo=github&label=Followers&labelColor=172235&color=3699E8" alt="Followers" />
+  </a>
 </p>
- -->
-### Connect
+ 
+### Let's Connect
+<a href="https://www.linkedin.com/in/malek-nasser/">
+  <img src="https://img.shields.io/badge/LinkedIn-176B9D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/malek-nasser">
+  <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
-**[LinkedIn ↗](https://www.linkedin.com/in/malek-nasser/)** &nbsp;·&nbsp; **[GitHub ↗](https://github.com/malek-nasser)**
-
-Open to conversations about Java, Spring Boot, full-stack engineering, and AI-assisted development.
+Open to professional networking, engineering collaborations,
+and meaningful discussions about enterprise software development.
