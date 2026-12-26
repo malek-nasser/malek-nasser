@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/premium-type-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/premium-type-dark.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/premium-type-light-mobile.svg" />
-  <img src="./assets/premium-type-light.svg" width="100%" alt="Malek Nasser — Java Software Engineer | Java, Spring Boot, React, Oracle" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/banner-refined-dark-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-refined-dark.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/banner-refined-light-mobile.svg" />
+  <img src="./assets/banner-refined-light.svg" width="100%" alt="Malek Nasser — Java Software Engineer. Backend and Full-stack Development." />
 </picture>
 
 
@@ -13,12 +13,12 @@
 ### Technical Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/tech-expanded-dark-narrow.svg" />
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/tech-expanded-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-expanded-dark.svg" />
-  <source media="(max-width: 420px)" srcset="./assets/tech-expanded-light-narrow.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/tech-expanded-light-mobile.svg" />
-  <img src="./assets/tech-expanded-light.svg" width="700" alt="Java · Spring Boot · React · JavaScript · Tailwind CSS · Oracle · MySQL · Git · Maven · Docker" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/stack-refined-dark-narrow.svg" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/stack-refined-dark-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-refined-dark.svg" />
+  <source media="(max-width: 420px)" srcset="./assets/stack-refined-light-narrow.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/stack-refined-light-mobile.svg" />
+  <img src="./assets/stack-refined-light.svg" width="720" alt="Java · Spring Boot · Oracle · MySQL · React · JavaScript · Tailwind CSS · Git · Maven · Docker" />
 </picture>
 
 <details>
