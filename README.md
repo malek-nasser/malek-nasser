@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/banner-refined-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-refined-dark.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/banner-refined-light-mobile.svg" />
-  <img src="./assets/banner-refined-light.svg" width="100%" alt="Malek Nasser — Java Software Engineer. Backend and Full-stack Development." />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/banner-github-dark-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-github-dark.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/banner-github-light-mobile.svg" />
+  <img src="./assets/banner-github-light.svg" width="100%" alt="Malek Nasser | Software Developer | Full Stack Development" />
 </picture>
 
 
