@@ -58,14 +58,11 @@ My interests are in **enterprise software engineering** and **AI-assisted develo
     <img src="https://img.shields.io/github/followers/malek-nasser?style=flat-square&logo=github&label=Followers&labelColor=172235&color=3699E8" alt="Followers" />
   </a>
 </p>
- 
-### Let's Connect
-<a href="https://www.linkedin.com/in/malek-nasser/">
-  <img src="https://img.shields.io/badge/LinkedIn-176B9D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/malek-nasser">
-  <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
 
-Open to professional networking, engineering collaborations,
-and meaningful discussions about enterprise software development.
+---
+
+### Connect
+
+Open to conversations about Java, full-stack engineering, and AI-assisted development.
+
+<p><a href="https://www.linkedin.com/in/malek-nasser/"><img src="./assets/connect-linkedin.svg" width="112" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/malek-nasser"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg" /><img src="./assets/connect-github-light.svg" width="112" height="36" alt="GitHub" /></picture></a></p>
