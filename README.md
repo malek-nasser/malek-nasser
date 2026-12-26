@@ -16,14 +16,21 @@
 
 ### Technical Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/tech-expanded-dark-narrow.svg" />
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/tech-expanded-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-expanded-dark.svg" />
-  <source media="(max-width: 420px)" srcset="./assets/tech-expanded-light-narrow.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/tech-expanded-light-mobile.svg" />
-  <img src="./assets/tech-expanded-light.svg" width="700" alt="Java · Spring Boot · React · JavaScript · Tailwind CSS · Oracle · MySQL · Git · Maven · Docker" />
-</picture>
+<p>
+<img src="./assets/icon-java.svg" width="22" height="22" alt="" />&nbsp;Java &emsp;
+<img src="./assets/icon-spring.svg" width="22" height="22" alt="" />&nbsp;Spring&nbsp;Boot &emsp;
+<img src="./assets/icon-react.svg" width="22" height="22" alt="" />&nbsp;React &emsp;
+<img src="./assets/icon-javascript.svg" width="22" height="22" alt="" />&nbsp;JavaScript &emsp;
+<img src="./assets/icon-tailwindcss.svg" width="22" height="22" alt="" />&nbsp;Tailwind&nbsp;CSS
+</p>
+
+<p>
+<img src="./assets/icon-oracle.svg" width="38" height="22" alt="" />&nbsp;Oracle &emsp;
+<img src="./assets/icon-mysql.svg" width="22" height="22" alt="" />&nbsp;MySQL &emsp;
+<img src="./assets/icon-git.svg" width="22" height="22" alt="" />&nbsp;Git &emsp;
+<img src="./assets/icon-maven.svg" width="22" height="22" alt="" />&nbsp;Maven &emsp;
+<img src="./assets/icon-docker.svg" width="22" height="22" alt="" />&nbsp;Docker
+</p>
 
 <details>
 <summary>Frameworks, databases &amp; tooling</summary>
@@ -41,14 +48,14 @@
 
 Focus areas: enterprise Java, full-stack integration, and AI-assisted development.
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/engineering-focus-dark-narrow.svg" />
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/engineering-focus-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/engineering-focus-dark.svg" />
-  <source media="(max-width: 420px)" srcset="./assets/engineering-focus-light-narrow.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/engineering-focus-light-mobile.svg" />
-  <img src="./assets/engineering-focus-light.svg" width="760" alt="Enterprise Java: Modular services, clear API contracts, and relational data design. Full-stack Engineering: Java and Spring Boot backends connected to React interfaces. AI-assisted Development: Exploring AI support for coding, testing, and documentation, with human review." />
-</picture>
+**Enterprise Java**  
+Modular services, clear API contracts, and relational data design.
+
+**Full-stack Engineering**  
+Java and Spring Boot backends connected to React interfaces.
+
+**AI-assisted Development**  
+Exploring AI support for coding, testing, and documentation, with human review.
 
 ### GitHub Overview
 
