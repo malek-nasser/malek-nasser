@@ -17,12 +17,12 @@
 ### Technical Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/tech-type-dark-narrow.svg" />
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/tech-type-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-type-dark.svg" />
-  <source media="(max-width: 420px)" srcset="./assets/tech-type-light-narrow.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/tech-type-light-mobile.svg" />
-  <img src="./assets/tech-type-light.svg" width="580" alt="Java · Spring Boot · React · Oracle · Git · Docker" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/tech-expanded-dark-narrow.svg" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/tech-expanded-dark-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-expanded-dark.svg" />
+  <source media="(max-width: 420px)" srcset="./assets/tech-expanded-light-narrow.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/tech-expanded-light-mobile.svg" />
+  <img src="./assets/tech-expanded-light.svg" width="700" alt="Java · Spring Boot · React · JavaScript · Tailwind CSS · Oracle · MySQL · Git · Maven · Docker" />
 </picture>
 
 <details>
@@ -39,11 +39,16 @@
 
 ### Engineering Direction
 
-My interests are in **enterprise software engineering** and **AI-assisted development**:
+Focus areas: enterprise Java, full-stack integration, and AI-assisted development.
 
-- **Enterprise Java:** application architecture, maintainable services, API boundaries, and relational persistence.
-- **Full-stack systems:** connecting Java backends, React interfaces, and relational data.
-- **AI-assisted engineering:** exploring support for coding, testing, and documentation, with code review and verification central to the workflow.
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/engineering-focus-dark-narrow.svg" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/engineering-focus-dark-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/engineering-focus-dark.svg" />
+  <source media="(max-width: 420px)" srcset="./assets/engineering-focus-light-narrow.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/engineering-focus-light-mobile.svg" />
+  <img src="./assets/engineering-focus-light.svg" width="760" alt="Enterprise Java: Modular services, clear API contracts, and relational data design. Full-stack Engineering: Java and Spring Boot backends connected to React interfaces. AI-assisted Development: Exploring AI support for coding, testing, and documentation, with human review." />
+</picture>
 
 ### GitHub Overview
 
