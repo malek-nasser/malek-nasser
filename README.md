@@ -71,3 +71,9 @@ Focus areas: enterprise Java, full-stack integration, and AI-assisted developmen
 Open to conversations about Java, full-stack engineering, and AI-assisted development.
 
 <p><a href="https://www.linkedin.com/in/malek-nasser/"><img src="./assets/connect-linkedin.svg" width="112" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/malek-nasser"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg" /><img src="./assets/connect-github-light.svg" width="112" height="36" alt="GitHub" /></picture></a></p>
+
+<!-- X and Discord: add href="YOUR_PROFILE_URL" to the corresponding <a> tag below. -->
+<p><a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-x-dark.svg" /><img src="./assets/connect-x-light.svg" width="112" height="36" alt="X" /></picture></a>&nbsp;&nbsp;<a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-discord-dark.svg" /><img src="./assets/connect-discord-light.svg" width="112" height="36" alt="Discord" /></picture></a></p>
+
+<!-- Email: add href="mailto:YOUR_EMAIL". YouTube: add href="YOUR_CHANNEL_URL". -->
+<p><a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg" /><img src="./assets/connect-email-light.svg" width="112" height="36" alt="Email" /></picture></a>&nbsp;&nbsp;<a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-youtube-dark.svg" /><img src="./assets/connect-youtube-light.svg" width="112" height="36" alt="YouTube" /></picture></a></p>
