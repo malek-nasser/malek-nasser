@@ -5,14 +5,10 @@
   <img src="./assets/premium-type-light.svg" width="100%" alt="Malek Nasser — Java Software Engineer | Java, Spring Boot, React, Oracle" />
 </picture>
 
-<!-- <p align="center">
-  <a href="#technical-stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
-  <a href="#connect">Connect</a>
-</p> -->
 
 **Java Software Engineer** focused on backend and full-stack development. My core stack combines **Java and Spring Boot**, **React**, and **Oracle**.
 
+---
 
 ### Technical Stack
 
@@ -37,18 +33,15 @@
 
 </details>
 
-### Engineering Direction
+---
 
-Focus areas: enterprise Java, full-stack integration, and AI-assisted development.
+### Engineering Focus
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 420px)" srcset="./assets/engineering-focus-dark-narrow.svg" />
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/engineering-focus-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/engineering-focus-dark.svg" />
-  <source media="(max-width: 420px)" srcset="./assets/engineering-focus-light-narrow.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/engineering-focus-light-mobile.svg" />
-  <img src="./assets/engineering-focus-light.svg" width="760" alt="Enterprise Java: Modular services, clear API contracts, and relational data design. Full-stack Engineering: Java and Spring Boot backends connected to React interfaces. AI-assisted Development: Exploring AI support for coding, testing, and documentation, with human review." />
-</picture>
+Interested in building modern, secure, and scalable software systems.
+
+- **Enterprise Engineering** — Modular architecture, secure APIs, and scalable backend systems.
+- **Full-Stack Development** — Java, Spring Boot, React, and Oracle.
+- **AI-Assisted Engineering** — Exploring AI agents for software development, testing, and automation.
 
 ### GitHub Overview
 
@@ -70,10 +63,38 @@ Focus areas: enterprise Java, full-stack integration, and AI-assisted developmen
 
 Open to conversations about Java, full-stack engineering, and AI-assisted development.
 
-<p><a href="https://www.linkedin.com/in/malek-nasser/"><img src="./assets/connect-linkedin.svg" width="112" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/malek-nasser"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg" /><img src="./assets/connect-github-light.svg" width="112" height="36" alt="GitHub" /></picture></a></p>
-
-<!-- X and Discord: add href="YOUR_PROFILE_URL" to the corresponding <a> tag below. -->
-<p><a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-x-dark.svg" /><img src="./assets/connect-x-light.svg" width="112" height="36" alt="X" /></picture></a>&nbsp;&nbsp;<a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-discord-dark.svg" /><img src="./assets/connect-discord-light.svg" width="112" height="36" alt="Discord" /></picture></a></p>
-
-<!-- Email: add href="mailto:YOUR_EMAIL". YouTube: add href="YOUR_CHANNEL_URL". -->
-<p><a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg" /><img src="./assets/connect-email-light.svg" width="112" height="36" alt="Email" /></picture></a>&nbsp;&nbsp;<a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-youtube-dark.svg" /><img src="./assets/connect-youtube-light.svg" width="112" height="36" alt="YouTube" /></picture></a></p>
+<p>
+  <a href="https://www.linkedin.com/in/malek-nasser/">
+    <img src="./assets/connect-linkedin.svg" width="112" height="36" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/malek-nasser">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-github-dark.svg" />
+      <img src="./assets/connect-github-light.svg" width="112" height="36" alt="GitHub" />
+    </picture>
+  </a>
+  <a href="https://x.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-x-dark.svg" />
+      <img src="./assets/connect-x-light.svg" width="112" height="36" alt="X" />
+    </picture>
+  </a>
+  <a href="https://discord.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-discord-dark.svg" />
+      <img src="./assets/connect-discord-light.svg" width="112" height="36" alt="Discord" />
+    </picture>
+  </a>
+  <a href="mailto:w@example.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-email-dark.svg" />
+      <img src="./assets/connect-email-light.svg" width="112" height="36" alt="Email" />
+    </picture>
+  </a>
+  <a <a href="https://www.youtube.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/connect-youtube-dark.svg" />
+      <img src="./assets/connect-youtube-light.svg" width="112" height="36" alt="YouTube" />
+    </picture>
+  </a>
+</p>
