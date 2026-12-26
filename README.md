@@ -6,7 +6,7 @@
 </picture>
 
 
-**Java Software Engineer** focused on backend and full-stack development. My core stack combines **Java and Spring Boot**, **React**, and **Oracle**.
+**Software Developer** building full-stack applications with **Java, Spring Boot, React, and Oracle**. Focused on clean architecture, maintainable code, and reliable user experiences.
 
 ---
 
